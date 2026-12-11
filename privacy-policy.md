@@ -87,14 +87,6 @@ technologies for the purposes of monitoring and improving our Site and
 understanding and improving the effectiveness of our advertising. See our
 [Cookie Policy](#cookie-policy) below for more information.
 
-We use a third-party analytics service, Google Analytics, a service provided by
-Google LLC (“Google”). Google Analytics uses cookies to help us analyze how
-users use the Site and enhance your experience when you use the Service. For
-more information on how Google uses this data, go to
-[here](https://policies.google.com/technologies/partner-sites). You may also download the
-Google Analytics opt-out browser add on, available
-[here](https://tools.google.com/dlpage/gaoptout).
-
 We may also collect personal information, such as your email address, phone
 number, or mailing address when you request information about our Services,
 register for our newsletter, request customer or technical support, apply for a
@@ -287,8 +279,8 @@ Our uses of these Technologies fall into the following general categories:
   identifying you when you sign into our Services or keeping track of your
   specified preferences, interests, or past items viewed;
 
-Some third-party services that we use, such as Intercom or Google Analytics, may
-place their own cookies in your browser.
+Some third-party services that we use, such as Intercom, may place their own
+cookies in your browser.
 
 You may stop or restrict the placement of Technologies on your device or remove
 them by adjusting your preferences as your browser or device permits. However,
