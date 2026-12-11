@@ -1,7 +1,7 @@
 # Range Privacy Policy
 
 - _Effective: May 14, 2018_
-- _Updated: June 14, 2023_
+- _Updated: December 11, 2026_
 
 Privacy is important. We respect yours. Our goal is to do more than we have to
 by law — we want to earn your trust that we are careful with your data. This
@@ -88,10 +88,10 @@ understanding and improving the effectiveness of our advertising. See our
 [Cookie Policy](#cookie-policy) below for more information.
 
 We use a third-party analytics service, Google Analytics, a service provided by
-Google, Inc. (“Google”). Google Analytics uses cookies to help us analyze how
+Google LLC (“Google”). Google Analytics uses cookies to help us analyze how
 users use the Site and enhance your experience when you use the Service. For
 more information on how Google uses this data, go to
-[here](www.google.com/policies/privacy/partners/). You may also download the
+[here](https://policies.google.com/technologies/partner-sites). You may also download the
 Google Analytics opt-out browser add on, available
 [here](https://tools.google.com/dlpage/gaoptout).
 
@@ -148,6 +148,48 @@ limit data collection to the minimum required to provide the service to you.
 Please refer to the
 [integrations help center](https://www.range.co/help/connecting-apps-and-integrations) to find up to
 date information on how each integration works and what data is stored.
+
+#### Google user data
+
+If you sign in with Google or connect a Google service to Range, we access only
+the Google data that the feature you turned on needs:
+
+- **Sign in with Google.** Your name, email address and profile picture, to
+  create and identify your Range account.
+- **Google Calendar.** The events on your calendars, so that you can add
+  meetings to your Check-Ins and run meetings in Range, and so that Range can
+  add or update the calendar events for meetings you organize with it.
+- **Google Drive.** The names, links and activity dates of files you have
+  worked on, so that you can attach them to your Check-Ins. Range does not read
+  the contents of your files.
+- **Google Workspace groups.** When a Workspace administrator connects it, the
+  groups in your organization’s directory, their members and your
+  organization’s domains, so that teams in Range can be kept in step with
+  those groups.
+
+Range’s use and transfer to any other app of information received from Google
+APIs will adhere to the
+[Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy),
+including the Limited Use requirements. In particular:
+
+- We use Google user data only to provide and improve the features described
+  above, which you can see in Range.
+- We do not sell Google user data, and we do not use it for advertising.
+- We do not use Google user data to develop, improve or train generalized
+  artificial intelligence or machine learning models.
+- We do not transfer Google user data to others except as needed to provide
+  those features (for example, to the service providers that host Range), to
+  comply with applicable law, or as part of a merger, acquisition or sale of
+  assets with notice to users.
+- Our staff do not read Google user data unless you ask us to (for example, to
+  resolve a support request), it is needed for security purposes or to comply
+  with applicable law, or the data has been aggregated and anonymized for our
+  internal operations.
+
+You can disconnect a Google service from Range at any time in your Range
+settings, and you can withdraw Range’s access from your
+[Google Account](https://myaccount.google.com/permissions). When you
+disconnect, we stop collecting data from that service.
 
 ### How we use data
 
@@ -278,7 +320,7 @@ responsible for taking reasonable measures to secure your account (like using a
 strong password).
 
 We encourage the responsible disclosure of vulnerabilities of our Services by
-emailing [security@range.co](mailto:security@range.co) If we learn of a security
+emailing [security@range.co](mailto:security@range.co). If we learn of a security
 system’s breach, we may attempt to notify you electronically by posting a notice
 on our Services, by mail, or by sending an email to you.
 
@@ -302,10 +344,15 @@ your personal information under United States law may be different than in your
 home country. If you choose to use the Services, you need to agree to our Terms
 of Service, which set out the contract between Range and its users.
 
-Range Labs Inc. is certified under the EU-U.S. and the Swiss-U.S. Privacy Shield
-Framework and adheres to the Privacy Shield Principles. For more, see Range’s
-[Range’s Privacy Shield Policy](./privacy-shield-policy.html). We endeavor to
-safeguard your information consistent with the requirements of applicable laws.
+When we transfer personal information from the European Economic Area, the
+United Kingdom or Switzerland to the United States, we rely on contractual
+safeguards, including the Standard Contractual Clauses approved by the European
+Commission, and the equivalent terms recognized in the United Kingdom and
+Switzerland. Range no longer relies on the EU-U.S. or Swiss-U.S. Privacy Shield
+Frameworks, and is not certified under the EU-U.S. Data Privacy Framework. We
+endeavor to safeguard your information consistent with the requirements of
+applicable laws. To ask for a copy of the safeguards we use, contact us as set
+forth in “[Questions](#questions)” below.
 
 ### Your Privacy Rights
 
