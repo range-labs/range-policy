@@ -1,6 +1,6 @@
-# Sub Processors
+# Subprocessors
 
-_Updated: June 14, 2023_
+_Updated: December 11, 2026_
 
 To support the delivery of our Services, Range Labs Inc. may engage and use data
 processors with access to certain Customer Data (each, a “**Subprocessor**”).
@@ -12,22 +12,20 @@ Subprocessor.
 | Entity Name               | Processing Activities  | Entity Location |
 | ------------------------- | ---------------------- | --------------- |
 | Amazon Web Services, Inc. | Cloud Service Provider | United States   |
-| Algolia, Inc.             | Search Infrastructure  | United States   |
 
 ## Other Subprocessors
 
-| Entity Name                    | Processing Activities      | Entity Location |
-| ------------------------------ | -------------------------- | --------------- |
-| Appcues                        | User onboarding            | United States   |
-| HubSpot, Inc.                  | Customer success & support | United States   |
-| Google, Inc.                   | Data analytics, marketing  | United States   |
-| Intercom R&D Unlimited Company | Customer success & support | United States   |
-| Sendgrid, Inc.                 | Product email              | United States   |
-| Segment.io, Inc.               | Data analytics             | United States   |
-| Slack Technologies, Inc.       | Chat ops                   | United States   |
-| Stitch, Inc.                   | Cloud-based ETL            | United States   |
-| Stripe, Inc.                   | Payment processing         | United States   |
-| Zebrafish Labs, Inc            | Image processing           | United States   |
+| Entity Name                        | Processing Activities      | Entity Location |
+| ---------------------------------- | -------------------------- | --------------- |
+| Functional Software, Inc. (Sentry) | Error monitoring           | United States   |
+| Google LLC                         | Data analytics, marketing  | United States   |
+| Intercom R&D Unlimited Company     | Customer success & support | United States   |
+| Twilio Inc. (SendGrid)             | Product email              | United States   |
+| Segment.io, Inc.                   | Data analytics             | United States   |
+| Slack Technologies, Inc.           | Chat ops                   | United States   |
+| Stitch, Inc.                       | Cloud-based ETL            | United States   |
+| Stripe, Inc.                       | Payment processing         | United States   |
+| Zebrafish Labs, Inc. (imgix)       | Image processing           | United States   |
 
 ## Updates
 
