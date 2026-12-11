@@ -21,7 +21,6 @@ Subprocessor.
 | Google LLC                         | Data analytics, marketing  | United States   |
 | Intercom R&D Unlimited Company     | Customer success & support | United States   |
 | Twilio Inc. (SendGrid)             | Product email              | United States   |
-| Segment.io, Inc.                   | Data analytics             | United States   |
 | Slack Technologies, Inc.           | Chat ops                   | United States   |
 | Stitch, Inc.                       | Cloud-based ETL            | United States   |
 | Stripe, Inc.                       | Payment processing         | United States   |
